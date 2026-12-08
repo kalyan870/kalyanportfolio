@@ -2,9 +2,9 @@
 <img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
 </div>
 
-# Run and deploy your AI Studio app
+# Kalyan Portfolio — Gemini-powered React App
 
-This contains everything you need to run your app locally.
+An AI Studio-generated React and Vite application scaffold with a small Express development server. Gemini-backed features require a private `GEMINI_API_KEY`; the repository does not include credentials.
 
 View your app in AI Studio: https://ai.studio/apps/82ca899e-1cac-4648-a0f2-50e07e290542
 
@@ -13,11 +13,17 @@ View your app in AI Studio: https://ai.studio/apps/82ca899e-1cac-4648-a0f2-50e07
 **Prerequisites:**  Node.js
 
 
-1. Install dependencies:
-   `npm install`
+1. Install the locked dependencies:
+   `npm ci`
 2. Copy [.env.example](.env.example) to `.env.local` and set `GEMINI_API_KEY` there. Keep `.env.local` private and out of Git.
 3. Run the app:
    `npm run dev`
+
+Create a production frontend bundle with `npm run build`, preview it with `npm run preview`, and check TypeScript with `npm run lint`.
+
+## Configuration and limits
+
+The app depends on a valid Google Gemini API key for model-backed features. Keep the key server-side, never commit it, and expect those features to remain unavailable until the local environment is configured.
 
 ## Architecture
 
