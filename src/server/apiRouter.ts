@@ -6,7 +6,7 @@ const GITHUB_REPOS_URL =
   "https://api.github.com/users/kalyan870/repos?sort=updated&per_page=100";
 const GITHUB_EVENTS_URL =
   "https://api.github.com/users/kalyan870/events/public?per_page=10";
-const RECIPIENT_EMAIL = "saragdamkalyan068@gmail.com";
+const RECIPIENT_EMAIL = "saragadamkalyan068@gmail.com";
 
 export interface ParsedSubstackPost {
   id: string;

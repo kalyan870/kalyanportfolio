@@ -1,34 +1,55 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
-
-# Kalyan Portfolio — Gemini-powered React App
+# Saragadam Kalyan | AI & Full-Stack Portfolio
 
 [![GitHub repository](https://img.shields.io/badge/GitHub-kalyan870%2Fkalyanportfolio-181717?style=flat-square&logo=github)](https://github.com/kalyan870/kalyanportfolio) [![Primary language](https://img.shields.io/badge/Primary%20language-TypeScript-2563eb?style=flat-square)](https://github.com/kalyan870/kalyanportfolio)
 
-An AI Studio-generated React and Vite application scaffold with a small Express development server. Gemini-backed features require a private `GEMINI_API_KEY`; the repository does not include credentials.
+**A responsive portfolio for exploring Kalyan's background, selected AI and full-stack projects, technical writing, and contact options.**
 
-View your app in AI Studio: https://ai.studio/apps/82ca899e-1cac-4648-a0f2-50e07e290542
+[Open the hosted AI Studio app](https://ai.studio/apps/82ca899e-1cac-4648-a0f2-50e07e290542)
 
-## Run Locally
+## What is included
 
-**Prerequisites:**  Node.js
+- A React portfolio with sections for projects, articles, GitHub activity, résumé, and contact.
+- Project and article detail routes with shareable page metadata.
+- An Express API layer for selected external content and form integrations.
+- Local portfolio artwork, screenshots, and a résumé PDF under `public/assets/aistudio/`.
 
+Some external integrations require credentials or third-party availability. The UI provides fallback content for selected feeds; a live integration should not be assumed available without its configuration.
 
-1. Install the locked dependencies:
-   `npm ci`
-2. Copy [.env.example](.env.example) to `.env.local` and set `GEMINI_API_KEY` there. Keep `.env.local` private and out of Git.
-3. Run the app:
-   `npm run dev`
+## Technology
 
-Create a production frontend bundle with `npm run build`, preview it with `npm run preview`, and check TypeScript with `npm run lint`.
+React 19, TypeScript, Vite, Express, Node.js, and the Google GenAI SDK.
 
-## Configuration and limits
+## Run locally
 
-The app depends on a valid Google Gemini API key for model-backed features. Keep the key server-side, never commit it, and expect those features to remain unavailable until the local environment is configured.
+**Requirements:** Node.js 20.19+ or 22.12+, and npm.
+
+```bash
+npm ci
+```
+
+Copy [`.env.example`](.env.example) to `.env.local` and configure only the services you want to use. Keep `.env.local` private and never commit provider credentials.
+
+```bash
+npm run dev
+```
+
+The development command starts the Express server and serves the app and `/api` routes. Build the production frontend with `npm run build`; run `npm run lint` for the TypeScript check.
+
+## Configuration and security
+
+`GEMINI_API_KEY` is required only for model-backed features. Newsletter and email delivery settings are optional. Configure these values on the server or hosting platform, never in client-side code. Review [`SECURITY.md`](SECURITY.md) for the project's security guidance.
+
+## Project layout
+
+```text
+src/components/   Portfolio sections and reusable UI
+src/data/         Curated project and article content
+src/server/       API routes and external-content helpers
+api/              Vercel API entry point
+public/assets/    Portfolio visuals and résumé
+```
 
 ## Architecture
-
 
 ![kalyanportfolio architecture map](docs/images/kalyanportfolio-architecture.png)
 
