@@ -4,6 +4,8 @@
 
 # Kalyan Portfolio — Gemini-powered React App
 
+[![GitHub repository](https://img.shields.io/badge/GitHub-kalyan870%2Fkalyanportfolio-181717?style=flat-square&logo=github)](https://github.com/kalyan870/kalyanportfolio) [![Primary language](https://img.shields.io/badge/Primary%20language-TypeScript-2563eb?style=flat-square)](https://github.com/kalyan870/kalyanportfolio)
+
 An AI Studio-generated React and Vite application scaffold with a small Express development server. Gemini-backed features require a private `GEMINI_API_KEY`; the repository does not include credentials.
 
 View your app in AI Studio: https://ai.studio/apps/82ca899e-1cac-4648-a0f2-50e07e290542
