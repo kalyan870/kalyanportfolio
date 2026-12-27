@@ -1,5 +1,13 @@
 # Saragadam Kalyan | AI & Full-Stack Portfolio
 
+<!-- live-demo:start -->
+[![Project Source](https://img.shields.io/badge/PROJECT_SOURCE-Open_Repository-087F6D?style=for-the-badge)](https://github.com/kalyan870/kalyanportfolio)
+
+**Live demo** — No public deployment link is currently documented. See the project instructions below for local usage.
+
+<!-- live-demo:end -->
+
+
 [![GitHub repository](https://img.shields.io/badge/GitHub-kalyan870%2Fkalyanportfolio-181717?style=flat-square&logo=github)](https://github.com/kalyan870/kalyanportfolio) [![Primary language](https://img.shields.io/badge/Primary%20language-TypeScript-2563eb?style=flat-square)](https://github.com/kalyan870/kalyanportfolio)
 
 **A responsive portfolio for exploring Kalyan's background, selected AI and full-stack projects, technical writing, and contact options.**
