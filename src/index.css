@@ -347,3 +347,38 @@ body {
     animation: none !important;
   }
 }
+
+/* Portfolio hero refinement */
+.portfolio-hero {
+  background: radial-gradient(ellipse at 8% 10%, #fff9ed 0%, transparent 42%),
+    radial-gradient(ellipse at 92% 12%, #e4dfff 0%, transparent 40%), var(--paper);
+}
+.hero-eyebrow {
+  width: fit-content;
+  padding: .45rem .75rem;
+  border: 1px solid rgba(70, 53, 125, .18);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, .65);
+}
+.hero-eyebrow > span:first-child {
+  border-radius: 50%;
+  background: #5b48c9;
+  box-shadow: 0 0 0 3px rgba(91, 72, 201, .13);
+}
+.hero-title { color: #191527; }
+.hero-portrait-panel {
+  background: radial-gradient(ellipse at 70% 15%, #c9c2ff, transparent 55%),
+    linear-gradient(145deg, #a998ff, #7868ed);
+}
+.hero-photo {
+  border-radius: 18px 18px 0 0;
+  box-shadow: 0 18px 38px rgba(37, 24, 84, .28);
+}
+.hero-note { border-radius: 10px; }
+.portfolio-hero a:focus-visible, .portfolio-hero button:focus-visible {
+  outline: 3px solid #5b48c9;
+  outline-offset: 4px;
+}
+@media (prefers-reduced-motion: reduce) {
+  .marquee-track, .orbit-ring { animation: none !important; }
+}

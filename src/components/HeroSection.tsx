@@ -17,19 +17,19 @@ export default function HeroSection() {
   const [imgFailed, setImgFailed] = useState(false);
 
   return (
-    <section id="top" className="bg-[#f4eff2]">
+    <section id="top" className="portfolio-hero">
       <div className="editorial-wrap pt-10 md:pt-14 pb-0">
         <div className="grid grid-cols-1 lg:grid-cols-[1.15fr_0.95fr] gap-10 lg:gap-12 items-stretch">
           {/* Left Editorial Copy */}
           <div className="pb-10 lg:pb-14 flex flex-col justify-between">
             <div>
-              <p className="font-mono-code text-[11px] font-semibold tracking-[0.08em] text-black/80 mb-5 flex items-center gap-2.5">
+              <p className="hero-eyebrow font-mono-code text-[11px] font-semibold tracking-[0.08em] text-black/80 mb-5 flex items-center gap-2.5">
                 <span className="inline-block w-2 h-2 bg-[#de4ba4]" aria-hidden="true" />
                 <span>{PROFILE.roleLine}</span>
               </p>
 
               <h1
-                className="text-[clamp(2.9rem,6.3vw,5.75rem)] font-extrabold leading-[0.96] tracking-[-0.055em] text-black mb-6"
+                className="hero-title text-[clamp(2.9rem,6.3vw,5.75rem)] font-extrabold leading-[0.96] tracking-[-0.055em] text-black mb-6"
                 style={{ textWrap: "balance" }}
               >
                 {PROFILE.name}
@@ -79,7 +79,7 @@ export default function HeroSection() {
               <button
                 type="button"
                 onClick={() => setNoteIdx((i) => (i + 1) % CURIOSITY_NOTES.length)}
-                className="group text-left bg-white border border-black px-4 py-3 shadow-[4px_4px_0_#000] hover:bg-[#dff247] transition-colors duration-150 flex-1"
+                className="hero-note group text-left bg-white border border-black px-4 py-3 shadow-[4px_4px_0_#000] hover:bg-[#dff247] transition-colors duration-150 flex-1"
               >
                 <div className="flex items-center justify-between gap-3 mb-1">
                   <span className="font-mono-code text-[11px] font-semibold text-black inline-flex items-center gap-1.5">
@@ -103,7 +103,7 @@ export default function HeroSection() {
           </div>
 
           {/* Right Stepped Violet Portrait Panel */}
-          <div className="portrait-panel-cutout min-h-[460px] lg:min-h-[600px] px-6 pt-16 pb-0 flex items-end justify-center overflow-visible">
+          <div className="portrait-panel-cutout hero-portrait-panel min-h-[460px] lg:min-h-[600px] px-6 pt-16 pb-0 flex items-end justify-center overflow-visible">
             {/* Pixel accents */}
             <div className="pixel-cluster-pink left-8 top-14" aria-hidden="true" />
             <div className="pixel-cluster-lime right-0 bottom-16" aria-hidden="true" />
@@ -115,7 +115,7 @@ export default function HeroSection() {
 
             {/* Portrait Image or Fallback */}
             {!imgFailed ? (
-              <div className="relative z-10 w-full max-w-[390px] border-t border-x border-black bg-[#101418] overflow-hidden shadow-[6px_6px_0_#000]">
+              <div className="hero-photo relative z-10 w-full max-w-[390px] border-t border-x border-black bg-[#101418] overflow-hidden shadow-[6px_6px_0_#000]">
                 <img
                   src={HERO_PORTRAIT_SRC}
                   alt="Portrait of Saragadam Kalyan, AI Engineer and Full-Stack Developer"
