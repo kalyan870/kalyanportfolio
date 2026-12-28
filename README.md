@@ -2,10 +2,7 @@
 
 <!-- live-demo:start -->
 
-[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-Open_Studio_Portfolio-087F6D?style=for-the-badge&logo=vercel&logoColor=white)](https://kalyan-portfolio-studio.vercel.app/)
-[![Project Source](https://img.shields.io/badge/PROJECT_SOURCE-Open_Repository-087F6D?style=for-the-badge)](https://github.com/kalyan870/kalyanportfolio)
-
-**Live Studio portfolio** — [Open the live app →](https://kalyan-portfolio-studio.vercel.app/)
+[![Live demo](https://img.shields.io/badge/LIVE_DEMO-OPEN_STUDIO_PORTFOLIO-087F6D?style=flat-square)](https://kalyan-portfolio-studio.vercel.app/)
 
 <!-- live-demo:end -->
 
@@ -14,7 +11,6 @@
 
 **A responsive portfolio for exploring Kalyan's background, selected AI and full-stack projects, technical writing, and contact options.**
 
-[Open the hosted AI Studio app](https://ai.studio/apps/82ca899e-1cac-4648-a0f2-50e07e290542)
 
 ## What is included
 
