@@ -1,9 +1,11 @@
 # Saragadam Kalyan | AI & Full-Stack Portfolio
 
 <!-- live-demo:start -->
+
+[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-Open_Studio_Portfolio-087F6D?style=for-the-badge&logo=vercel&logoColor=white)](https://kalyan-portfolio-studio.vercel.app/)
 [![Project Source](https://img.shields.io/badge/PROJECT_SOURCE-Open_Repository-087F6D?style=for-the-badge)](https://github.com/kalyan870/kalyanportfolio)
 
-**Live demo** — No public deployment link is currently documented. See the project instructions below for local usage.
+**Live Studio portfolio** — [Open the live app →](https://kalyan-portfolio-studio.vercel.app/)
 
 <!-- live-demo:end -->
 
