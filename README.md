@@ -7,7 +7,7 @@
 <!-- live-demo:end -->
 
 
-[![GitHub repository](https://img.shields.io/badge/GitHub-kalyan870%2Fkalyanportfolio-181717?style=flat-square&logo=github)](https://github.com/kalyan870/kalyanportfolio) [![Primary language](https://img.shields.io/badge/Primary%20language-TypeScript-2563eb?style=flat-square)](https://github.com/kalyan870/kalyanportfolio)
+[![GitHub repository](https://img.shields.io/static/v1?label=GitHub&message=kalyan870%2Fkalyanportfolio&color=181717&style=flat-square&logo=github)](https://github.com/kalyan870/kalyanportfolio) [![Primary language](https://img.shields.io/badge/Primary%20language-TypeScript-2563eb?style=flat-square)](https://github.com/kalyan870/kalyanportfolio)
 
 **A responsive portfolio for exploring Kalyan's background, selected AI and full-stack projects, technical writing, and contact options.**
 
